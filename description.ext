@@ -1,0 +1,9 @@
+class CfgFunctions
+{
+	#include "rifleRange\functions.hpp"
+};
+
+class CfgSounds
+{
+	#include "rifleRange\sounds.hpp"
+};
